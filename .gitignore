@@ -1,0 +1,24 @@
+# Dependencies and build outputs
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+# macOS app build artifacts
+mac-app/build/
+mac-app/AppIcon.iconset/
+
+# Python virtual environments and caches
+.venv/
+.venv-science/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS and editor artifacts
+.DS_Store
+*.log
+*.swp
+.idea/
+.vscode/

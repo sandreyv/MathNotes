@@ -1,0 +1,41 @@
+{
+  "name": "math-notes",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "build:mac": "bash mac-app/build.sh"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^5.1.1",
+    "d3-delaunay": "^6.0.4",
+    "fft.js": "^4.0.4",
+    "javascript-lp-solver": "^1.0.3",
+    "lucide-react": "^1.16.0",
+    "mathjs": "^15.1.0",
+    "ml-matrix": "^6.12.2",
+    "nerdamer": "^1.1.13",
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1",
+    "simple-statistics": "^7.9.0",
+    "super-hover": "^0.1.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.7"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.0",
+    "@testing-library/user-event": "^14.6.1",
+    "@types/node": "^25.9.2",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "jsdom": "^27.3.0",
+    "vitest": "^4.0.15"
+  }
+}
